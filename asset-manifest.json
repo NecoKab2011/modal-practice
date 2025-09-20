@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.js": "/modal-practice/static/js/main.e874174d.js",
+    "main.js": "/modal-practice/static/js/main.c4ce7fdd.js",
     "index.html": "/modal-practice/index.html",
-    "main.e874174d.js.map": "/modal-practice/static/js/main.e874174d.js.map"
+    "main.c4ce7fdd.js.map": "/modal-practice/static/js/main.c4ce7fdd.js.map"
   },
   "entrypoints": [
-    "static/js/main.e874174d.js"
+    "static/js/main.c4ce7fdd.js"
   ]
 }
